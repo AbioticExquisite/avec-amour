@@ -45,7 +45,7 @@
 
 
 
-<!---test--->
+<!--test-->
 <script>
   let name = '';
   let email = '';
@@ -77,4 +77,4 @@
     <button type="submit">Send</button>
   </form>
 </div>
-<!---test--->
+<!--test-->
