@@ -8,9 +8,11 @@
     <a href="/" class="btn btn-ghost text-xl">
 	<img src="logo.png" class="h-15" alt="">
 	</a>
-	<input type="text" placeholder="Search" class="input w-auto" />
+  
   </div>
   <div class="flex-none">
+  	<input type="text" placeholder="Search" class="input w-auto" />
+
     <ul class="menu menu-horizontal px-1">
       <li><a href="signin">Sign in</a></li>
       <li>
