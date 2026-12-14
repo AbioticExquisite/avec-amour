@@ -13,5 +13,5 @@
     <span class="validator-hint hidden">Required</span>
   </label>
 
-  <button class="btn btn-neutral mt-4" type="submit">Sign in</button>
+  <button class="btn btn-info mt-4" type="submit">Sign in</button>
 </form>

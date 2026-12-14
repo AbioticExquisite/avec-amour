@@ -8,7 +8,7 @@
     <a href="/" class="btn btn-ghost text-xl">
 	<img src="logo.png" class="h-15" alt="">
 	</a>
-	<input type="text" placeholder="Search" class="input w-300" />
+	<input type="text" placeholder="Search" class="input w-auto" />
   </div>
   <div class="flex-none">
     <ul class="menu menu-horizontal px-1">
@@ -20,6 +20,7 @@
 		  <!--adding this nav until I get products-->
          <li><a href="/">Home</a></li>
             <li><a href="/browse">Products</a></li>
+			<li><a href="/contact">Contact</a></li>
           </ul>
         </details>
       </li>
