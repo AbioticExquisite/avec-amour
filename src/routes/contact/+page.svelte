@@ -26,7 +26,7 @@
 <div class="flex-none">
         <form class="fieldset bg-base-200 border-base-300 rounded-box border p-4 h-100">
   <fieldset class="fieldset">
-    <label class="label">Email</label>
+    <label class="label">Name</label>
     <div>
     <input type="email" class="input validator" placeholder="Email" required />
     <input type="email" class="input validator" placeholder="Email" required />
