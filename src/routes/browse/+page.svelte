@@ -3,13 +3,16 @@
 </script>
 
 <h1 class=text-3xl>Products</h1>
-<p>"Products coming soon!"</p>
 
 <p>We have {data.products.length} products</p>
 
-
-<li>
+{#if data.products.length === 0}
+<br>
+<p class=text-xl>Products in progress... come back soon!</p>
+{:else}
+<ul>
     {#each data.products as product}
     <li>{product.name}: ${product.price}</li>
     {/each}
-</li>
+</ul>
+{/if}
