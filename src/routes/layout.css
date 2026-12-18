@@ -1,3 +1,5 @@
+@import '@fontsource-variable/playfair-display';
+@import '@fontsource-variable/ibm-plex-sans';
 @import 'tailwindcss';
 @plugin "daisyui" {
   themes: light --default;
@@ -35,3 +37,9 @@
   --depth: 0;
   --noise: 0;
 }
+
+@theme {
+  --font-sans: 'Playfair Display Variable', serif;
+  --font-heading: "IBM Plex Sans Variable", sans-serif;
+}
+  h1, h2, h3 { font-family: var(--font-heading), sans-serif;}
