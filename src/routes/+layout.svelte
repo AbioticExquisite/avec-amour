@@ -6,7 +6,7 @@
 <div class="navbar bg-base-100 shadow-sm">
   <div class="flex-1 min-h-15">
     <a href="/" class="btn btn-ghost text-xl">
-	<img src="logo.png" class="w-15" alt="Logo">
+	<img src="/logo.png" class="w-15" alt="logo">
 	</a>
 
   </div>

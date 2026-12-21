@@ -11,11 +11,9 @@
 {/if}
     </figure>
     <div class="card-body">
-<h2 class="card-title">{product.name}</h2>
+<h2 class="card-title">
+    <a href="/product/{product.id}" class="link link-hover">{product.name}</a>
+</h2>
 <p class="text-lg font-bold">${product.price}</p>
-<div>
-    <button class="btn btn-neutral w-30">Add to Cart</button>
-    <button class="btn btn-accent w-30">Buy Now</button>
-</div>
     </div>
 </div>
