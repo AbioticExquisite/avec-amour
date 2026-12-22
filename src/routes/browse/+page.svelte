@@ -7,9 +7,10 @@
 
 <p>We have {data.products.length} products</p>
 
+
 {#if data.products.length === 0}
 <br>
-<p class=text-xl>Products in progress... come back soon!</p>
+<p class="text-xl text-error">No results found for "{data.q}"</p>
 {:else}
 <div class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
     {#each data.products as product}
@@ -19,3 +20,4 @@
 {/each}
 </div>
 {/if}
+

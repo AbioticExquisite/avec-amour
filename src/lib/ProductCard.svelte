@@ -16,4 +16,8 @@
 </h2>
 <p class="text-lg font-bold">${product.price}</p>
     </div>
+    <div class="p-3">
+        <button class="btn btn-neutral" disabled>Add to Cart</button>
+        <button class="btn btn-accent" disabled>Buy Now</button>
+    </div>
 </div>
