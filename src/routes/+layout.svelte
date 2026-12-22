@@ -11,6 +11,7 @@
 
   </div>
   <div class="flex-none">
+  
   	<form method="GET" class="inline-block">
      <input name="q" placeholder="Search" class="input" />
     </form>
